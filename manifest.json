@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:03:22.446Z",
+  "generatedAt": "2026-12-08T07:17:46.579Z",
   "selectorManifest": {
     "schemaVersion": 1,
     "keyId": "update-key-1",
-    "createdAt": "2026-12-08T07:03:22.446Z",
+    "createdAt": "2026-12-08T07:17:46.579Z",
     "signatureEncoding": "base64",
     "signature": "PaX5bYKaUdM8GUBCbcaJw7apsQrKalrFndH19TpSXp+DzcosmhlGqk1zdQv+KuTAEneCcOcdTkW+sHa6KtGrAg==",
     "payload": {
@@ -344,14 +344,14 @@
   "runtimeManifest": {
     "schemaVersion": 1,
     "keyId": "update-key-1",
-    "createdAt": "2026-12-08T07:03:22.446Z",
+    "createdAt": "2026-12-08T07:17:46.579Z",
     "signatureEncoding": "base64",
-    "signature": "e6moBpoWB/7etx6Xydpglw7Nl0jzdwIJQvpQZeKeBsfDcZIOYzY8c27Fxg733UA47k07ozyct8ht19C7hlk7Cg==",
+    "signature": "qIkGVcHbo31FvpmnHBiaqSxlKBKlP8Wai3xPIl3tIYx53k7wqaQoeO8IWeNuQuHtMcy5FV+nnxqQPG7FU7B2BA==",
     "payload": {
       "schemaVersion": 1,
       "app": {
         "latestVersion": "0.2.3",
-        "minimumVersion": "0.2.2",
+        "minimumVersion": "0.2.3",
         "releaseNotesUrl": "",
         "updatePolicy": "optional"
       },
