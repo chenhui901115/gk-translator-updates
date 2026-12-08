@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T05:17:28.447Z",
+  "generatedAt": "2026-12-08T06:14:44.534Z",
   "selectorManifest": {
     "schemaVersion": 1,
     "keyId": "update-key-1",
-    "createdAt": "2026-11-30T05:17:28.447Z",
+    "createdAt": "2026-12-08T06:14:44.534Z",
     "signatureEncoding": "base64",
-    "signature": "mtja0bsIhpko7sm5ymKZnol4R8bZhzVp14zDw3THlCfhRO10iRgpoQ97yhSSfqqF3z1dumh7JtNeiqoskJqnDA==",
+    "signature": "PaX5bYKaUdM8GUBCbcaJw7apsQrKalrFndH19TpSXp+DzcosmhlGqk1zdQv+KuTAEneCcOcdTkW+sHa6KtGrAg==",
     "payload": {
       "schemaVersion": 1,
       "manifestVersion": "whatsapp-selectors-2026-08-06",
@@ -324,6 +324,15 @@
             },
             {
               "selector": "[role=\"button\"][aria-label^=\"Send \"]"
+            },
+            {
+              "selector": "[role=\"button\"][aria-label=\"发送\"]"
+            },
+            {
+              "selector": "[role=\"button\"][aria-label=\"Send\"]"
+            },
+            {
+              "selector": "[role=\"button\"][aria-label=\"傳送\"]"
             }
           ],
           "pickStrategy": "firstVisible",
@@ -335,14 +344,14 @@
   "runtimeManifest": {
     "schemaVersion": 1,
     "keyId": "update-key-1",
-    "createdAt": "2026-11-30T05:17:28.447Z",
+    "createdAt": "2026-12-08T06:14:44.534Z",
     "signatureEncoding": "base64",
-    "signature": "gol8dHOmy9PbVVe3KSAElFA9PNgu9SB8bPpAHkvkfND6CKZ/ta3eSjdDSvTfKo6Olgryx8JlNVmKqoeQcN/1Dg==",
+    "signature": "hUeEfnmti4l0rpZY3GhRjAxKgX9OitToyFsgFUG6MYryXKk3GcVwtJDuhtgmdlVQYPIyGPit0RoutsTj0m5sCg==",
     "payload": {
       "schemaVersion": 1,
       "app": {
         "latestVersion": "0.2.2",
-        "minimumVersion": "0.2.2",
+        "minimumVersion": "0.2.3",
         "releaseNotesUrl": "",
         "updatePolicy": "optional"
       },
