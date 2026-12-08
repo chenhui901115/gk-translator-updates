@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:59:11.245Z",
+  "generatedAt": "2026-12-08T07:03:22.446Z",
   "selectorManifest": {
     "schemaVersion": 1,
     "keyId": "update-key-1",
-    "createdAt": "2026-12-08T06:59:11.245Z",
+    "createdAt": "2026-12-08T07:03:22.446Z",
     "signatureEncoding": "base64",
     "signature": "PaX5bYKaUdM8GUBCbcaJw7apsQrKalrFndH19TpSXp+DzcosmhlGqk1zdQv+KuTAEneCcOcdTkW+sHa6KtGrAg==",
     "payload": {
@@ -344,7 +344,7 @@
   "runtimeManifest": {
     "schemaVersion": 1,
     "keyId": "update-key-1",
-    "createdAt": "2026-12-08T06:59:11.245Z",
+    "createdAt": "2026-12-08T07:03:22.446Z",
     "signatureEncoding": "base64",
     "signature": "e6moBpoWB/7etx6Xydpglw7Nl0jzdwIJQvpQZeKeBsfDcZIOYzY8c27Fxg733UA47k07ozyct8ht19C7hlk7Cg==",
     "payload": {
